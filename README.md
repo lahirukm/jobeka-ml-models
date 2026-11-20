@@ -6,9 +6,9 @@ AI-powered job matching models developed for the JobEka mobile application.
 
 ## 👥 Group Members
 
-- ITBIN-2211-0277 — K.M.L. Sampath
-- ITBIN-2211-0139 — Sanjula Ashan Ananda
-- ITBIN-2211-0152 — M.N.S.K Bandara
+- K.M.L. Sampath ([@lahirukm](https://github.com/lahirukm))
+- Sanjula Ashan Ananda
+- M.N.S.K. Bandara
 
 ---
 
@@ -78,6 +78,7 @@ This model is designed for career-based job matching using professional criteria
 
 ## 📊 Results
 
+- Part-Time Model Accuracy ≈ 91% (RandomForest, 200 trees, tuned with grid search)
 - Full-Time Model Accuracy ≈ 80%
 - Realistic classification performance
 - Balanced predictions across classes
@@ -86,18 +87,10 @@ This model is designed for career-based job matching using professional criteria
 
 ## 🚀 Project Status
 
-✔ Machine Learning Models Completed  
-✔ Ready for Backend Integration  
-🔄 Backend Development In Progress
-
----
-
-## 📱 Future Work
-
-- Integrate models with Node.js backend
-- Develop REST API for real-time predictions
-- Connect with mobile application
-- Deploy to cloud environment
+✔ Machine learning models completed  
+✔ Integrated into the production **FastAPI** backend ([jobeka-backend](https://github.com/lahirukm/jobeka-backend))  
+✔ Serving real-time predictions to the JobEka Android app ([Job_Eka](https://github.com/lahirukm/Job_Eka))  
+✔ Deployed on Render
 
 ---
 
